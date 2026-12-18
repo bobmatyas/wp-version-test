@@ -76,7 +76,6 @@ export async function createSite({ path, name, wp, php }) {
   const { code, stdout, stderr } = await run('studio', [
     'create', '--path', path, '--name', name,
     '--wp', wp, '--php', php,
-    '--runtime', 'native',
     '--file-access', 'all-files',
     '--start', '--skip-browser',
   ]);
